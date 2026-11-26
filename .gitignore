@@ -1,0 +1,13 @@
+# Archivos de Python y Jupyter
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+
+# Descargas temporales de CR2MET (varios GB); el resumen va en data/raw/clima_regiones.csv
+*.nc
+data/raw/cr2met_por_anio/
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
